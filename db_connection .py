@@ -1,0 +1,11 @@
+
+import mysql.connector
+
+def get_connection():
+    conn = mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password="YOUR_PASSWORD",
+        database="client_query_db"
+    )
+    return conn
